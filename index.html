@@ -156,6 +156,9 @@
 
         .testimonial-card{background: var(--white); border-radius:15px; padding: 2rem; box-shadow: var(--shadow); border-left: 4px solid var(--accent); margin-bottom: 1rem;}
 
+        .headline-photo{max-width:380px;margin:0 auto 2rem;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-hover);border:4px solid var(--white);outline:2px solid var(--light);}
+        .headline-photo img{width:100%;height:440px;object-fit:cover;object-position:top;display:block;}
+        @media(max-width:768px){.headline-photo{max-width:85%;}.headline-photo img{height:360px;}}
         @media(max-width:768px){
             section{padding:40px 0;}
             .hero-section{padding:50px 0 30px;}
@@ -241,45 +244,12 @@
 </section>
 
 
-<!-- ===== GALLERY ===== -->
-<section class="py-5" style="background: var(--white);">
-    <div class="container">
-        <h2 class="text-center display-5 fw-bold mb-3" style="color:var(--primary);">📸 Glimpses from Our Community</h2>
-        <p class="text-center text-muted mb-4">Hamari learning journey ki kuch jhalkiyan</p>
-        <div class="gallery-grid">
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/zh5sDvph/Whats-App-Image-2026-11-20-at-11-33-09-PM.jpg" alt="Heena Ahmed community photo 1" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/8nGF1V1H/Whats-App-Image-2026-12-09-at-10-09-38-AM.jpg" alt="Heena Ahmed community photo 2" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/cKkVJ0g4/Whats-App-Image-2026-12-09-at-10-11-35-AM.jpg" alt="Heena Ahmed community photo 3" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/4wCFxdX5/Whats-App-Image-2026-12-09-at-10-11-36-AM.jpg" alt="Heena Ahmed community photo 4" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/bMjTC0VH/Whats-App-Image-2026-12-09-at-10-09-38-AM-1.jpg" alt="Heena Ahmed community photo 5" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/p6TfQD4F/Whats-App-Image-2026-12-09-at-10-09-39-AM.jpg" alt="Heena Ahmed community photo 6" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/Z12D7GVS/Whats-App-Image-2026-12-09-at-10-09-39-AM-1.jpg" alt="Heena Ahmed community photo 7" loading="lazy" style="object-fit:contain;">
-            </div>
-            <div class="gallery-item shine-effect" style="background:var(--lightest);">
-                <img src="https://i.ibb.co/rR68B0vG/Whats-App-Image-2026-12-09-at-10-09-40-AM.jpg" alt="Heena Ahmed community photo 8" loading="lazy" style="object-fit:contain;">
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- ===== WHAT YOU'LL LEARN ===== -->
 <section class="py-5" style="background: var(--white);">
     <div class="container">
         <h2 class="text-center display-5 fw-bold mb-3" style="color:var(--primary);">📚 What You'll Learn</h2>
-        <p class="text-center text-muted mb-4">Practical digital skills — basics se shuru, step by step</p>
+        <p class="text-center text-muted mb-4">Practical digital skills, taught step by step from the basics</p>
+        <div class="headline-photo"><img src="https://i.ibb.co/zh5sDvph/Whats-App-Image-2026-11-20-at-11-33-09-PM.jpg" alt="Heena Ahmed" loading="lazy"></div>
         <div class="row g-3">
             <div class="col-md-6 col-lg-4">
                 <div class="step-card shine-effect">
@@ -331,6 +301,7 @@
 <section class="py-5" style="background: linear-gradient(135deg, #FFF5F7, var(--lightest));">
     <div class="container">
         <h2 class="text-center display-5 fw-bold mb-4" style="color:var(--primary);">What Happens When You Join?</h2>
+        <div class="headline-photo"><img src="https://i.ibb.co/8nGF1V1H/Whats-App-Image-2026-12-09-at-10-09-38-AM.jpg" alt="Heena Ahmed" loading="lazy"></div>
         <div class="row g-3">
             <div class="col-md-6 col-lg-3">
                 <div class="step-card shine-effect">
@@ -381,10 +352,34 @@
     </div>
 </section>
 
+<!-- ===== ACHIEVEMENTS ===== -->
+<section class="py-5" style="background: var(--white);">
+    <div class="container">
+        <h2 class="text-center display-5 fw-bold mb-4" style="color:var(--primary);">🏆 Achievements</h2>
+        <div class="headline-photo"><img src="https://i.ibb.co/cKkVJ0g4/Whats-App-Image-2026-12-09-at-10-11-35-AM.jpg" alt="Heena Ahmed" loading="lazy"></div>
+        <div class="gallery-grid">
+            <div class="gallery-item shine-effect" style="background:var(--lightest);">
+                <img src="https://i.ibb.co/NgCdF7wq/Whats-App-Image-2026-11-20-at-11-35-32-PM.jpg" alt="Achievement 1" loading="lazy" style="object-fit:contain;">
+            </div>
+            <div class="gallery-item shine-effect" style="background:var(--lightest);">
+                <img src="https://i.ibb.co/rRPjB97q/Whats-App-Image-2026-11-20-at-11-33-13-PM-3.jpg" alt="Achievement 2" loading="lazy" style="object-fit:contain;">
+            </div>
+            <div class="gallery-item shine-effect" style="background:var(--lightest);">
+                <img src="https://i.ibb.co/prw7bVgx/Whats-App-Image-2026-11-20-at-11-33-13-PM-2.jpg" alt="Achievement 3" loading="lazy" style="object-fit:contain;">
+            </div>
+            <div class="gallery-item shine-effect" style="background:var(--lightest);">
+                <img src="https://i.ibb.co/LX332FTj/Whats-App-Image-2026-11-20-at-11-33-12-PM-1.jpg" alt="Achievement 4" loading="lazy" style="object-fit:contain;">
+            </div>
+        </div>
+        <p class="text-center text-muted small mt-3 mb-0">Individual results. Results vary and are not guaranteed.</p>
+    </div>
+</section>
+
 <!-- ===== STATS ===== -->
 <section class="py-5" style="background: linear-gradient(135deg,var(--lightest),var(--white));">
     <div class="container">
         <h2 class="text-center display-5 fw-bold mb-4" style="color:var(--primary);">Know Your Coach</h2>
+        <div class="headline-photo"><img src="https://i.ibb.co/4wCFxdX5/Whats-App-Image-2026-12-09-at-10-11-36-AM.jpg" alt="Heena Ahmed" loading="lazy"></div>
         <div class="row g-3 align-items-center">
             <div class="col-md-6">
                 <div class="d-flex align-items-center gap-3 p-3 rounded-2 mb-3 shadow-sm" style="background: var(--white); border-left: 4px solid var(--accent);">
@@ -418,6 +413,7 @@
 <section class="py-5" style="background: var(--white);">
     <div class="container">
         <h2 class="text-center display-5 fw-bold mb-4" style="color:var(--primary);">Frequently Asked Questions</h2>
+        <div class="headline-photo"><img src="https://i.ibb.co/bMjTC0VH/Whats-App-Image-2026-12-09-at-10-09-38-AM-1.jpg" alt="Heena Ahmed" loading="lazy"></div>
         <div class="row justify-content-center">
             <div class="col-lg-10">
                 <div class="accordion" id="faqAccordion">
@@ -439,6 +435,7 @@
 <section class="py-5 text-white" style="background: linear-gradient(135deg,var(--primary),var(--darkest));">
     <div class="container text-center">
         <h2 class="display-4 fw-bold mb-3">Ready to Learn Something New?</h2>
+        <div class="headline-photo"><img src="https://i.ibb.co/p6TfQD4F/Whats-App-Image-2026-12-09-at-10-09-39-AM.jpg" alt="Heena Ahmed" loading="lazy"></div>
         <p class="fs-5 mb-4">Join women who are learning new digital skills and growing with confidence</p>
         <div class="card border-0 p-4 p-md-5 mb-4" style="background:var(--white);color:var(--darkest);">
             <h3 class="h4 fw-bold mb-3" style="color:var(--accent);">📲 How to Start?</h3>
